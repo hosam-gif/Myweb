@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اسم موقعك | الصفحة الرئيسية</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #475569;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1050px;
+            margin: 0 auto;
+        }
+
+        /* الشريط العلوي */
+        header {
+            background-color: var(--card);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* الواجهة الرئيسية */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: #ffffff;
+            text-align: center;
+            padding: 85px 20px;
+            border-radius: 0 0 24px 24px;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 650px;
+            margin: 0 auto 28px;
+            color: #e0e7ff;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: var(--primary-dark);
+            padding: 12px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.95;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+
+        /* الأقسام */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--muted);
+            max-width: 600px;
+            margin: 0 auto 36px;
+        }
+
+        /* البطاقات */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 26px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 0.98rem;
+        }
+
+        /* قسم التواصل */
+        .contact-box {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 36px 24px;
+            text-align: center;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        /* التذييل */
+        footer {
+            text-align: center;
+            padding: 26px 20px;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+            font-size: 0.95rem;
+            background-color: var(--card);
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+            .nav-links {
+                gap: 12px;
+                font-size: 0.92rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav">
+            <a href="#" class="logo">اسم موقعك</a>
+            <nav class="nav-links">
+                <a href="#about">من نحن</a>
+                <a href="#services">الخدمات</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>مرحباً بك في موقعنا</h1>
+                <p>هنا تكتب وصفاً مختصراً وواضحاً عن مشروعك أو خدماتك أو هدف موقعك، ليظهر مباشرة لزوارك بشكل أنيق ومرتب.</p>
+                <a href="#contact" class="btn">تواصل معنا الآن</a>
+            </div>
+        </div>
+
+        <section id="about" class="container">
+            <h2 class="section-title">من نحن</h2>
+            <p class="section-subtitle">
+                هذا النص تجريبي يمكنك تعديله لاحقاً للتعريف بنفسك أو بمشروعك ومجال عملك، وما الذي يميزك عن غيرك.
+            </p>
+        </section>
+
+        <section id="services" class="container">
+            <h2 class="section-title">خدماتنا</h2>
+            <p class="section-subtitle">أبرز المميزات أو الخدمات التي نقدمها</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>الخدمة الأولى</h3>
+                    <p>وصف مختصر للخدمة الأولى وكيف يستفيد منها العميل أو الزائر.</p>
+                </div>
+                <div class="card">
+                    <h3>الخدمة الثانية</h3>
+                    <p>وصف مختصر للخدمة الثانية بأسلوب واضح وبسيط.</p>
+                </div>
+                <div class="card">
+                    <h3>الخدمة الثالثة</h3>
+                    <p>وصف مختصر للخدمة الثالثة مع إبراز الجودة والسرعة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <div class="contact-box">
+                <h2 class="section-title">تواصل معنا</h2>
+                <p class="section-subtitle" style="margin-bottom: 10px;">
+                    يسعدنا تواصلك معنا عبر البريد الإلكتروني أو الوسائل التالية:
+                </p>
+                <div class="contact-buttons">
+                    <a href="mailto:example@email.com" class="btn btn-primary">راسلنا عبر البريد</a>
+                    <a href="#about" class="btn" style="border: 1px solid #cbd5e1;">رجوع للأعلى</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 اسم موقعك — جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
